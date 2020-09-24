@@ -31,12 +31,25 @@
 
 > ## view
 ### error.jsp
+* 오류 발생시 화면
+* go to home page 클릭 시 index.jsp로 이동 
 ### loginFail.jsp
+* 로그인 실패에 대한 페이지
 ### loginForm.jsp
+* id, password를 입력
+* login(submit)누르면 doLogin.java 호출
 ### loginSuccess.jsp
+* 로그인 성공 시 나타나는 페이지
 ### registerFail.jsp
+* 회원 가입 실패에 대한 페이지
 ### registerForm.jsp
+* id,pw,gender,email,name을 입력 받아 doRegister.java로 넘김
 ### registerSuccess.jsp
+* 회원가입 성공 시 나타나는 페이지
+***
+
+### index.jsp
+* 이용자가 login 혹은 register를 선택하여 해당 페이지로 이동
 
 
 
