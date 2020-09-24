@@ -8,8 +8,8 @@
 * DoRegister.java
 
 * Home.java
-1.request로 action값을 넘겨받음
-2.action값에 따라 로그인 혹은 회원가입 페이지로 이동
+1. request로 action값을 넘겨받음
+2. action값에 따라 로그인 혹은 회원가입 페이지로 이동
 
 > model
 * Customer.java
